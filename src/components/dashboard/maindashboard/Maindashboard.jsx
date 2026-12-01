@@ -102,30 +102,31 @@ const Maindashboard = () => {
 
                 <div className="mt-6 h-px w-12 bg-white/40 sm:mt-7 sm:w-16" />
 
-                {/* <p className="mt-5 max-w-[420px] text-[10px] leading-5 text-gray-300 sm:mt-6 sm:text-xs sm:leading-6 md:text-sm lg:mt-7 lg:text-base lg:leading-8 lg:text-gray-400">
+                <p className="mt-5 max-w-[420px] text-[10px] leading-5 text-gray-300 sm:mt-6 sm:text-xs sm:leading-6 md:text-sm lg:mt-7 lg:text-base lg:leading-8 lg:text-gray-400 sm:hidden lg:hidden">
                   Curated for modern elegance, crafted to leave a lasting
                   impression. Discover timeless fashion that reflects confidence
                   and individuality.
-                </p> */}
+                </p>
 
                 {/* Tablet and Desktop Button */}
-                {/* <button
+                <button
                   className="mt-6 hidden  w-full border border-white/80 bg-white/[0.04] px-5 py-3.5 text-[9px] uppercase tracking-[3px] backdrop-blur-sm transition-all duration-500 hover:bg-white hover:text-black sm:block sm:mt-7 sm:w-fit sm:px-7 sm:text-xs sm:tracking-[4px] lg:mt-8 lg:px-9 lg:py-4"
                   onClick={() => navigate("/mainpage")}
                 >
                   Shop Collection
                   <span className="ml-3">→</span>
-                </button> */}
+                </button>
               </motion.div>
 
               {/* Mobile Bottom Button */}
-              <button
-                className="absolute bottom-3 left-0 right-0 z-20 w-full border border-white/80 bg-white/[0.04] px-5 py-3.5 text-[9px] uppercase tracking-[3px] backdrop-blur-sm transition-all duration-500 hover:bg-white hover:text-black sm:hidden"
+               <button
+                className="absolute bottom-3 left-0 right-0 z-20 w-full border border-white/80 bg-white/[0.04] px-5 py-3.5 text-[9px] uppercase tracking-[3px] backdrop-blur-sm transition-all duration-500 hover:bg-white hover:text-black sm:hidden lg:hidden"
                 onClick={() => navigate("/mainpage")}
               >
                 Shop Collection
                 <span className="ml-3">→</span>
               </button>
+
 
               {/* Desktop Image */}
               <motion.div
