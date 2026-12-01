@@ -102,11 +102,11 @@ const Maindashboard = () => {
 
                 <div className="mt-6 h-px w-12 bg-white/40 sm:mt-7 sm:w-16" />
 
-                <p className="mt-5 max-w-[420px] text-[10px] leading-5 text-gray-300 sm:mt-6 sm:text-xs sm:leading-6 md:text-sm lg:mt-7 lg:text-base lg:leading-8 lg:text-gray-400">
+                {/* <p className="mt-5 max-w-[420px] text-[10px] leading-5 text-gray-300 sm:mt-6 sm:text-xs sm:leading-6 md:text-sm lg:mt-7 lg:text-base lg:leading-8 lg:text-gray-400">
                   Curated for modern elegance, crafted to leave a lasting
                   impression. Discover timeless fashion that reflects confidence
                   and individuality.
-                </p>
+                </p> */}
 
                 {/* Tablet and Desktop Button */}
                 {/* <button
