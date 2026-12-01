@@ -1,4 +1,3 @@
-
 import React, { useState, useEffect, useCallback } from "react";
 import { motion } from "motion/react";
 import PageTransition from "../../pagetransition/PageTransition";
@@ -34,7 +33,6 @@ const Maindashboard = () => {
     <PageTransition>
       <div className="relative h-dvh w-full overflow-hidden bg-[#080808] text-white">
         <div className="relative flex h-full flex-col overflow-hidden">
-
           {/* Background Text */}
           <h1 className="pointer-events-none absolute left-1/2 top-1/2 hidden -translate-x-1/2 -translate-y-1/2 select-none text-[340px] font-black leading-none tracking-[-25px] text-white/[0.025] lg:block">
             ME
@@ -42,7 +40,6 @@ const Maindashboard = () => {
 
           {/* Main Container */}
           <div className="relative z-10 mx-auto flex h-full w-full max-w-7xl flex-col px-5 py-4 sm:px-8 sm:py-5 md:px-10 lg:px-16 lg:py-8">
-
             {/* Navbar */}
             <div className="flex shrink-0 items-center justify-between border-b border-white/10 pb-4 sm:pb-5">
               <h1 className="text-2xl font-light tracking-[7px] sm:text-3xl sm:tracking-[10px]">
@@ -61,7 +58,6 @@ const Maindashboard = () => {
 
             {/* Hero Section */}
             <div className="relative grid min-h-0 flex-1 grid-cols-1 items-center gap-4 overflow-hidden pt-5 pb-20 sm:gap-4 sm:py-7 lg:grid-cols-2 lg:gap-10 lg:py-8">
-
               {/* Mobile Background Image */}
               {filterImage.map((image) => (
                 <div className="absolute inset-0 lg:hidden" key={image._id}>
@@ -113,18 +109,18 @@ const Maindashboard = () => {
                 </p>
 
                 {/* Tablet and Desktop Button */}
-                <button
-                  className="mt-6 hidden w-full border border-white/80 bg-white/[0.04] px-5 py-3.5 text-[9px] uppercase tracking-[3px] backdrop-blur-sm transition-all duration-500 hover:bg-white hover:text-black sm:block sm:mt-7 sm:w-fit sm:px-7 sm:text-xs sm:tracking-[4px] lg:mt-8 lg:px-9 lg:py-4"
+                {/* <button
+                  className="mt-6 hidden  w-full border border-white/80 bg-white/[0.04] px-5 py-3.5 text-[9px] uppercase tracking-[3px] backdrop-blur-sm transition-all duration-500 hover:bg-white hover:text-black sm:block sm:mt-7 sm:w-fit sm:px-7 sm:text-xs sm:tracking-[4px] lg:mt-8 lg:px-9 lg:py-4"
                   onClick={() => navigate("/mainpage")}
                 >
                   Shop Collection
                   <span className="ml-3">→</span>
-                </button>
+                </button> */}
               </motion.div>
 
               {/* Mobile Bottom Button */}
               <button
-                className="absolute bottom-3 left-0 right-0 z-20 w-full border border-white/80 bg-white/[0.04] px-5 py-3.5 text-[9px] uppercase tracking-[3px] backdrop-blur-sm transition-all duration-500 hover:bg-white hover:text-black sm:hidden lg:hidden"
+                className="absolute bottom-3 left-0 right-0 z-20 w-full border border-white/80 bg-white/[0.04] px-5 py-3.5 text-[9px] uppercase tracking-[3px] backdrop-blur-sm transition-all duration-500 hover:bg-white hover:text-black sm:hidden"
                 onClick={() => navigate("/mainpage")}
               >
                 Shop Collection
