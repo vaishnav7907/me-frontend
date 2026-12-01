@@ -109,25 +109,28 @@ const Maindashboard = () => {
                 </p>
 
                 {/* Tablet and Desktop Button */}
-                <button
-                  className="mt-6 hidden w-full border border-white/80 px-7 py-3 text-[9px] uppercase tracking-[3px] transition-all duration-500 hover:border-white hover:bg-white hover:text-black sm:block sm:w-full sm:py-3.5 sm:text-xs sm:tracking-[4px] lg:mt-8 lg:w-fit lg:px-9 lg:py-4"
-                  onClick={() => navigate("/mainpage")}
-                >
-                  Shop Collection
-                  <span className="ml-3">→</span>
-                </button>
+                {/* Shop Collection Button */}
+
+                {/* Shop Collection Button */}
+                {/* <button
+  className="absolute bottom-3 left-0 right-0 z-20 w-full border border-white/80 bg-white/[0.04] px-5 py-3.5 text-[9px] uppercase tracking-[3px] backdrop-blur-sm transition-all duration-500 hover:bg-white hover:text-black sm:bottom-6 sm:left-0 sm:right-auto sm:w-fit sm:px-7 sm:py-3.5 sm:text-xs sm:tracking-[4px] lg:bottom-8 lg:left-0 lg:px-9 lg:py-4"
+  onClick={() => navigate("/mainpage")}
+>
+  Shop Collection
+  <span className="ml-3">→</span>
+</button> */}
               </motion.div>
 
-              {/* Mobile Bottom Button */}
-              <div className="absolute bottom-3 left-0 right-0 z-20 sm:hidden">
+             
+                {/* Shop Collection Button */}
                 <button
-                  className="w-full border border-white/80 bg-white/[0.04] px-5 py-3.5 text-[9px] uppercase tracking-[3px] backdrop-blur-sm transition-all duration-500 hover:bg-white hover:text-black"
+                  className="absolute bottom-4 left-0 right-0 z-20 w-full border border-white/80 bg-white/[0.04] px-5 py-3.5 text-[9px] uppercase tracking-[3px] backdrop-blur-sm transition-all duration-500 hover:bg-white hover:text-black sm:bottom-6 sm:left-0 sm:right-auto sm:w-fit sm:px-7 sm:text-xs sm:tracking-[4px] lg:bottom-8 lg:left-0 lg:px-9 lg:py-4"
                   onClick={() => navigate("/mainpage")}
                 >
                   Shop Collection
                   <span className="ml-3">→</span>
                 </button>
-              </div>
+           
 
               {/* Desktop Image */}
               <motion.div
@@ -188,8 +191,6 @@ const Maindashboard = () => {
 };
 
 export default Maindashboard;
-
-
 
 // import React, { useState, useEffect, useCallback } from "react";
 // import { motion } from "motion/react";
