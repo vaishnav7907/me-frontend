@@ -124,7 +124,7 @@ const Maindashboard = () => {
              
                 {/* Shop Collection Button */}
                 <button
-                  className="absolute bottom-4 left-0 right-0 z-20 w-full border border-white/80 bg-white/[0.04] px-5 py-3.5 text-[9px] uppercase tracking-[3px] backdrop-blur-sm transition-all duration-500 hover:bg-white hover:text-black sm:bottom-6 sm:left-0 sm:right-auto sm:w-fit sm:px-7 sm:text-xs sm:tracking-[4px] lg:bottom-8 lg:left-0 lg:px-9 lg:py-4"
+                  className="absolute bottom-0 left-0 right-0 z-20 w-full border border-white/80 bg-white/[0.04] px-5 py-3.5 text-[9px] uppercase tracking-[3px] backdrop-blur-sm transition-all duration-500 hover:bg-white hover:text-black sm:bottom-6 sm:left-0 sm:right-auto sm:w-fit sm:px-7 sm:text-xs sm:tracking-[4px] lg:bottom-8 lg:left-0 lg:px-9 lg:py-4"
                   onClick={() => navigate("/mainpage")}
                 >
                   Shop Collection
